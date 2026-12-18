@@ -141,3 +141,8 @@ pytest -v
 - **Phase 1 (Complete — `v0.1.0-phase1` / `v0.1.1-phase1`):** Local polish Simulated Annealing, keep-side default, soft overlap legalization, pour-net via tolerance, `--proximity-group`, `--preview` (`tPlace`/`bPlace`), `.scr` + JSON emitter, and staged `eagle6-mcp` verification.
 - **Phase 2 (Complete — `v0.2.0-phase2`):** 2D routing congestion grid (`--congestion-weight`), opt-in double-sided mirroring (`--allow-mirror` / `--restrict-mirror` with range syntax), coarse-to-fine `place` subcommand (force-directed + spiral overlap legalization + SA), and multi-seed `--candidates K` with decoupled `candidates_manifest.json`.
 - **Phase 3 (Complete — `v0.3.0-phase3`):** Decoupled MCP server (`eagle6-placer-mcp`) exposing `audit_placement`, `polish_board`, and `place_board` over stdio (`pip install -e '.[mcp]'`).
+
+---
+
+### Credit where Credit is Due:
+The code for this application was developed with [Google Antigravity](https://antigravity.google/).  _Thank you!_
